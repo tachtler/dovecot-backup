@@ -329,15 +329,15 @@ Subject: $MAIL_SUBJECT
 Date: $VAR_EMAILDATE
 From: $VAR_SENDER
 To: $MAIL_RECIPIENT
- 
+
 MAIL
- 
+
 $CAT_COMMAND "$FILE_LAST_LOG" >> "$FILE_MAIL"
- 
+
 $PROG_SENDMAIL -f "$VAR_SENDER" -t $MAIL_RECIPIENT < "$FILE_MAIL"
- 
+
 $RM_COMMAND -f "$FILE_MAIL"
- 
+
 }
  
 function error () {
