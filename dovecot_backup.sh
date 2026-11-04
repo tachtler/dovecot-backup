@@ -7,8 +7,8 @@
 #               On error while execution, a LOG file and a error message     #
 #               will be send by e-mail.                                      #
 #                                                                            #
-# Last update : 23.08.2026                                                   #
-# Version     : 1.24                                                         #
+# Last update : 04.11.2026                                                   #
+# Version     : 1.25                                                         #
 #                                                                            #
 # Author      : Klaus Tachtler, <klaus@tachtler.net>                         #
 # DokuWiki    : http://www.dokuwiki.tachtler.net                             #
@@ -172,6 +172,10 @@
 # Description : Github: Issue #30                                            #
 #               COMPRESSION='zst' still creates gzip archives.               #
 #               Thanks to Matthias Hille.                                    #
+# -------------------------------------------------------------------------- #
+# Version     : 1.25                                                         #
+# Description : Clean up blank lines in dovecot_backup.sh                    #
+#               Thanks to Ralf Flederer.                                     #
 # -------------------------------------------------------------------------- #
 # Version     : x.xx                                                         #
 # Description : <Description>                                                #
